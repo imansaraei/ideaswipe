@@ -228,8 +228,8 @@ export const App: React.FC = () => {
             aria-label="Toggle notifications"
             className={`p-2 rounded-lg border transition-all active:scale-95 cursor-pointer ${
               isSubscribed
-                ? 'bg-jade/10 border-jade/50 text-jade shadow-[0_0_12px_rgba(16,185,129,0.3)]'
-                : 'bg-surface border-jade/20 text-mint/60 hover:text-mint hover:border-jade/40'
+                ? 'bg-jade/15 border-jade/50 text-jade shadow-jade-glow'
+                : 'bg-surface border-white/[0.08] text-mint/70 hover:text-mint hover:border-white/20'
             }`}
             title={isSubscribed ? 'Notifications enabled' : 'Enable daily shuffle notifications'}
           >
@@ -270,23 +270,6 @@ export const App: React.FC = () => {
             >
               <LogIn className="w-3.5 h-3.5" />
               <span className="hidden sm:inline whitespace-nowrap">Sign In</span>
-            </button>
-          )}
-
-          {/* Host Toggle (Visible when room loaded and user is host) */}
-          {currentRoom && isHost && (
-            <button
-              type="button"
-              onClick={() => setActiveTab(activeTab === 'host' ? 'deck' : 'host')}
-              aria-label={activeTab === 'host' ? 'Exit Host Dashboard' : 'Host Dashboard'}
-              className={`px-3 py-1.5 rounded-lg border text-xs font-semibold flex items-center gap-1.5 transition-all active:scale-95 cursor-pointer ${
-                activeTab === 'host'
-                  ? 'bg-jade text-obsidian border-jade shadow-jade-glow'
-                  : 'bg-surface border-jade/30 text-jade hover:border-jade/60'
-              }`}
-            >
-              <Shield className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">{activeTab === 'host' ? 'Deck' : 'Host'}</span>
             </button>
           )}
 

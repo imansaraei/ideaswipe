@@ -125,6 +125,10 @@ export function useSwipeGesture(options: UseSwipeGestureOptions = {}): SwipeGest
       if (disabled || isAnimating || (e.button !== undefined && e.button !== 0)) {
         return;
       }
+      const target = e.target as HTMLElement | null;
+      if (target?.closest?.('button, a, input, textarea')) {
+        return;
+      }
 
       try {
         e.currentTarget.setPointerCapture?.(e.pointerId);

@@ -169,8 +169,8 @@ export const LeaderboardView: React.FC<LeaderboardViewProps> = ({
                 onClick={() => onSelectIdea?.(idea)}
                 className={`p-5 rounded-2xl transition-all border relative overflow-hidden ${
                   isCrown
-                    ? 'bg-gradient-to-r from-[#0c2018] via-[#091b14] to-[#040e0a] border-jade/50 shadow-jade-glow'
-                    : 'bg-card border-jade/20 hover:border-jade/40'
+                    ? 'bg-gradient-to-r from-[#1b1c22] via-[#141519] to-[#0f1013] border-jade/45 shadow-jade-glow'
+                    : 'bg-card border-white/[0.08] hover:border-white/[0.15]'
                 } ${onSelectIdea ? 'cursor-pointer' : ''}`}
               >
                 {/* Header Row: Rank Badge, Title, Monospace Percentage */}

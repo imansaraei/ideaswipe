@@ -78,8 +78,8 @@ export const SwipeCard: React.FC<SwipeCardProps> = ({
   let dynamicBoxShadow = 'inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 16px 40px -8px rgba(0, 0, 0, 0.75)';
 
   if (isTopCard && glowColor === 'jade') {
-    dynamicBorderColor = `rgba(94, 106, 210, ${0.35 + glowIntensity * 0.65})`;
-    dynamicBoxShadow = `0 0 ${12 + glowIntensity * 24}px rgba(94, 106, 210, ${0.2 + glowIntensity * 0.45}), inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 40px -8px rgba(0, 0, 0, 0.85)`;
+    dynamicBorderColor = `rgba(76, 195, 138, ${0.35 + glowIntensity * 0.65})`;
+    dynamicBoxShadow = `0 0 ${12 + glowIntensity * 24}px rgba(76, 195, 138, ${0.2 + glowIntensity * 0.4}), inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 40px -8px rgba(0, 0, 0, 0.85)`;
   } else if (isTopCard && glowColor === 'rose') {
     dynamicBorderColor = `rgba(244, 63, 94, ${0.35 + glowIntensity * 0.65})`;
     dynamicBoxShadow = `0 0 ${12 + glowIntensity * 24}px rgba(244, 63, 94, ${0.2 + glowIntensity * 0.45}), inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 16px 40px -8px rgba(0, 0, 0, 0.85)`;
@@ -118,10 +118,10 @@ export const SwipeCard: React.FC<SwipeCardProps> = ({
         }}
       />
 
-      {/* MATCH stamp indicator (Jade) */}
+      {/* MATCH stamp indicator (Distinct Success Green) */}
       <div
         data-testid="stamp-match"
-        className="absolute top-6 left-6 z-20 pointer-events-none px-3.5 py-1 rounded-lg border-2 border-jade bg-obsidian/80 text-jade font-black tracking-widest text-lg uppercase shadow-jade-glow transform -rotate-12 transition-opacity"
+        className="absolute top-6 left-6 z-20 pointer-events-none px-3.5 py-1 rounded-lg border-2 border-[#4cc38a] bg-obsidian/85 text-[#4cc38a] font-black tracking-widest text-lg uppercase transform -rotate-12 transition-opacity"
         style={{
           opacity: matchOpacity,
           willChange: 'opacity, transform',
@@ -169,9 +169,9 @@ export const SwipeCard: React.FC<SwipeCardProps> = ({
 
       {/* Problem Statement if available */}
       {idea.problemStatement && (
-        <div className="mb-3.5 p-3 rounded-xl bg-obsidian/60 border border-jade/20 text-xs text-mint/75 leading-relaxed">
-          <div className="flex items-center gap-1.5 font-semibold text-jade mb-1">
-            <Lightbulb className="w-3.5 h-3.5 text-jade" />
+        <div className="mb-3.5 p-3 rounded-xl bg-obsidian/50 border border-white/[0.06] text-xs text-mint/80 leading-relaxed">
+          <div className="flex items-center gap-1.5 font-semibold text-mint-ivory mb-1">
+            <Lightbulb className="w-3.5 h-3.5 text-jade-muted" />
             <span>Problem</span>
           </div>
           <p>{idea.problemStatement}</p>
@@ -180,8 +180,8 @@ export const SwipeCard: React.FC<SwipeCardProps> = ({
 
       {/* Target Audience if available */}
       {idea.targetAudience && (
-        <div className="mb-4 p-3 rounded-xl bg-obsidian/60 border border-jade/20 text-xs text-mint/75 leading-relaxed">
-          <div className="flex items-center gap-1.5 font-semibold text-jade mb-1">
+        <div className="mb-4 p-3 rounded-xl bg-obsidian/50 border border-white/[0.06] text-xs text-mint/80 leading-relaxed">
+          <div className="flex items-center gap-1.5 font-semibold text-mint-ivory mb-1">
             <Target className="w-3.5 h-3.5 text-cyan-accent" />
             <span>Target Audience</span>
           </div>
